@@ -1,0 +1,46 @@
+# Core AI/Agent Framework
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+
+# Google Gemini Integration
+google-genai>=1.0.0
+langchain-google-genai>=2.0.0
+
+# Database & Data Management
+sqlalchemy>=2.0.0
+pandas>=2.1.0
+openpyxl>=3.1.0
+
+# Data Models & Validation
+pydantic[email]>=2.8.0
+pydantic-settings>=2.4.0
+
+# Web Framework & UI
+streamlit>=1.38.0
+fastapi>=0.110.0
+uvicorn>=0.30.0
+
+# Scheduling & Automation
+schedule>=1.2.0
+apscheduler>=3.10.0
+
+# Communication (Mock implementations)
+sendgrid>=6.11.0
+twilio>=9.2.0
+
+# Utilities
+python-dotenv>=1.0.0
+loguru>=0.7.0
+faker>=26.0.0
+python-dateutil>=2.9.0
+
+# File Processing
+pypdf>=4.3.0
+reportlab>=4.2.0
+
+# Testing & Development
+pytest>=8.3.0
+pytest-asyncio>=0.23.0
+black>=24.8.0
