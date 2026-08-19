@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""
-Enhanced Reminder Scheduler for Phase 4: Advanced Reminder System
-Handles 3-stage reminder system with email and SMS integration
-"""
-
 from typing import Dict, List, Optional
 from datetime import datetime, date, timedelta
 from dataclasses import dataclass

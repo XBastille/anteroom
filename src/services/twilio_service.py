@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""
-Twilio SMS Service for Phase 4: Advanced Reminder System
-Handles SMS notifications and patient response collection
-"""
-
 from typing import Dict, Optional
 from datetime import datetime
 from dataclasses import dataclass

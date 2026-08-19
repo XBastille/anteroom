@@ -1,8 +1,3 @@
-"""
-Calendly API Integration Service
-Implements Calendar & Integration Systems for Phase 3
-"""
-
 from typing import Dict, List, Optional
 from datetime import datetime, date, time, timedelta
 import requests

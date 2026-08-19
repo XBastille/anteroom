@@ -1,8 +1,3 @@
-"""
-Main application entry point for the Medical AI Scheduler
-This will be the Streamlit app that users interact with
-"""
-
 import streamlit as st
 import sys
 from pathlib import Path
@@ -32,7 +27,7 @@ def main():
 
     # Global header only for non-chat pages (chat has custom immersive UI)
     if page != "AI Scheduler":
-        st.title("Medical AI Scheduler")
+        st.title("Anteroom")
         st.markdown("---")
 
     # Check if setup is complete (show even in chat page if missing)

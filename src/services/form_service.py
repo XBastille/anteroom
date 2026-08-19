@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""
-Form Processing Service
-Handles PDF form integration and processing
-"""
-
 import shutil
 from pathlib import Path
 from datetime import datetime

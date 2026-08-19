@@ -1,7 +1,3 @@
-"""
-Pydantic models for the Medical AI Scheduler
-"""
-
 from datetime import datetime, date, time
 from typing import Optional, List, Literal
 from pydantic import BaseModel, Field, EmailStr

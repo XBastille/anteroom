@@ -1,8 +1,3 @@
-"""
-LangGraph-based scheduling service using Gemini 2.5 Pro
-Multi-agent orchestration for medical appointment scheduling
-"""
-
 from typing import TypedDict, Annotated, List, Dict, Optional
 from datetime import datetime, timedelta
 import json

@@ -1,8 +1,3 @@
-"""
-Excel Export Service
-Implements Excel export functionality for Phase 3
-"""
-
 from typing import Dict, List, Optional
 from datetime import datetime, date, timedelta
 from openpyxl import Workbook
@@ -14,7 +9,7 @@ from src.models.schemas import PatientType
 
 class ExcelExportService:
     """
-    Excel Export Service for Medical AI Scheduler
+    Excel export for Anteroom
     Implements Phase 3 Excel export functionality using openpyxl
     """
 
@@ -99,7 +94,7 @@ class ExcelExportService:
         ws = wb.create_sheet(title="Summary")
 
         # Title
-        ws['A1'] = "Medical AI Scheduler - Appointments Summary"
+        ws['A1'] = "Anteroom - Appointments Summary"
         ws['A1'].font = Font(size=16, bold=True)
         ws.merge_cells('A1:F1')
 
@@ -509,7 +504,7 @@ class ExcelExportService:
             ics_content = []
             ics_content.append("BEGIN:VCALENDAR")
             ics_content.append("VERSION:2.0")
-            ics_content.append("PRODID:-//Medical AI Scheduler//EN")
+            ics_content.append("PRODID:-//Anteroom//EN")
             ics_content.append("CALSCALE:GREGORIAN")
             ics_content.append("METHOD:PUBLISH")
             ics_content.append("X-WR-CALNAME:Medical Appointments")

@@ -1,1 +1,0 @@
-# Medical AI Scheduler Package

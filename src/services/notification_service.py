@@ -1,8 +1,3 @@
-"""
-Enhanced Notification and Reminder Service for Medical AI Scheduler
-Phase 3: Email automation, insurance collection, and form distribution
-"""
-
 from datetime import datetime, date, timedelta
 from typing import List, Dict, Optional, Union
 from dataclasses import dataclass, asdict

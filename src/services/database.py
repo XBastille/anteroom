@@ -1,8 +1,3 @@
-"""
-Database service for the Medical AI Scheduler
-Handles SQLAlchemy database operations and data management
-"""
-
 from sqlalchemy import create_engine, Column, Integer, String, Boolean, DateTime, Date, Time, Text, Enum as SQLEnum
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker, Session

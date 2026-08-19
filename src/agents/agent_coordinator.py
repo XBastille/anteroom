@@ -1,8 +1,3 @@
-"""
-LangGraph Agent Coordinator - Multi-Agent System
-Specialized agents for different aspects of medical scheduling
-"""
-
 from typing import Dict, List, Optional
 from datetime import datetime, timedelta
 import json

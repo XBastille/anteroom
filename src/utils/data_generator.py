@@ -1,8 +1,3 @@
-"""
-Synthetic data generator for the Medical AI Scheduler
-Generates realistic patient data, doctor schedules, and appointment templates
-"""
-
 import pandas as pd
 import random
 from datetime import datetime, time

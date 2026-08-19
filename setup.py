@@ -1,8 +1,3 @@
-"""
-Setup script for the Medical AI Scheduler
-Initializes the project with synthetic data and database setup
-"""
-
 import sys
 from pathlib import Path
 
@@ -17,7 +12,7 @@ from config.settings import settings
 def setup_project():
     """Initialize the project with all necessary data and configurations"""
 
-    print("Setting up Medical AI Scheduler...")
+    print("Setting up Anteroom...")
     print("=" * 50)
 
     # 1. Create necessary directories

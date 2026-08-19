@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""
-Permanent 3-Stage Reminder System
-Handles automated reminders with action-required messages and form attachments
-"""
-
 import sys
 import os
 from typing import Dict, List, Optional

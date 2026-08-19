@@ -1,7 +1,3 @@
-"""
-Configuration settings for the Medical AI Scheduler
-"""
-
 from pathlib import Path
 from pydantic_settings import BaseSettings
 from typing import Optional
